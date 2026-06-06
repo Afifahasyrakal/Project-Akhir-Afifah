@@ -1,0 +1,455 @@
+/* margin dan padding, serta font dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* (HAMBURGER MENU) */
+/* Navbar dengan latar belakang biru muda */
+.navbar {
+  background-color: #C4E2F5;
+  padding: 0.8rem 2rem;
+}
+
+/* Brand / logo */
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2b5b84;
+  transition: 0.3s;
+}
+.navbar-brand:hover {
+  color: #2b5b84;
+}
+
+/* Tautan menu */
+.navbar-nav .nav-link {
+  color: #2b5b84;
+  font-weight: 600;
+  margin: 0 5px;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+.navbar-nav .nav-link:hover {
+  background-color: rgba(43, 91, 132, 0.1);
+  color: #1a3f5c;
+}
+
+/* Tombol toggler (hamburger) */
+.navbar-toggler {
+  border: none;
+  background-color: transparent;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* HERO SECTION (HALAMAN HOME) */
+.hero {
+  height: 90vh;
+  background-image: url('img/home.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background-color: rgba(0,0,0,0.4);
+  background-blend-mode: overlay;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+.hero h6 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Tombol di hero */
+.btn-outline-dark {
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+.btn-light {
+  border-radius: 30px;
+  padding: 10px 25px;
+}
+
+/* ABOUT*/
+.about-text-box{
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-badge{
+    background: #C4E2F5;
+    color: #2b5b84;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-image-box{
+    border-radius: 30px;
+    padding: 30px;
+    text-align: center;
+}
+
+.about-img{
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    transition: .3s;
+}
+
+.about-img:hover{
+    transform: translateY(-5px);
+}
+
+.p1 {
+  color: #407dab;
+}
+
+/* PRODUCT CARD */
+.product-card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover{
+    box-shadow:
+    0 0 15px rgb(176, 197, 242),
+    0 0 30px rgba(183, 216, 239, 0.986);
+}
+
+.product-img-container {
+    width: 100%;
+    height: 290px;        /* tinggi gambar dibuat sama */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* biar gambar tetap rapi tanpa gepeng */
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #dc3545;
+}
+
+/*TESTIMONI PELANGGAN */
+
+/* Mengatur background section testimoni */
+.testimonial-section{
+    background: linear-gradient(to bottom,#ffffff,#f8fbff);
+}
+
+/* Badge kecil di atas judul */
+.testimonial-badge{
+    background:#C4E2F5;
+    color:#2b5b84;
+    padding:8px 18px;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* Kartu utama testimoni */
+.testimonial-card{
+    background:#fff;
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    height:100%;
+    transition:.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Efek ketika kursor diarahkan ke kartu */
+.testimonial-card:hover{
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 15px rgba(176,197,242,0.8),
+    0 0 30px rgba(183,216,239,0.7);
+}
+
+/* Mengatur ukuran ikon profil */
+.testimonial-profile{
+    font-size:55px;
+    color:#2b5b84;
+    margin-bottom:10px;
+}
+
+/* Mengatur warna dan ukuran bintang rating */
+.stars{
+    color:#ffc107;
+    font-size:1.2rem;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+/* Mengatur isi teks testimoni */
+.testimonial-card p{
+    color:#666;
+    line-height:1.7;
+    font-style:italic;
+}
+
+/* Mengatur nama pelanggan */
+.testimonial-card h6{
+    color:#2b5b84;
+    font-weight:700;
+    margin-top:15px;
+    margin-bottom:0;
+}
+
+/* Mengatur profesi pelanggan */
+.testimonial-card span{
+    color:#999;
+    font-size:14px;
+}
+
+/* CONTACT */
+.contact-card-box {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 10px;
+  transition: 0.3s;
+  text-align: center;
+}
+.contact-card-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+}
+
+
+.icon-circle {
+  width: 70px;     /* Mengatur lebar wadah */
+  height: 70px;    /* Mengatur tinggi wadah (harus sama agar bulat) */
+  border-radius: 50%;
+  display: flex;    /* menggunakan flexbox unutk memposisikan ikon */
+  align-items: center; 
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 2rem;
+}
+
+/* Warna latar ikon sesuai platform */
+.bg-whatsapp-light { background-color: #e0f5e8; color: #25D366; }
+.bg-instagram-light { background: radial-gradient(circle at 30% 30%, #fdf497, #fd5949, #d6249f); color: white; }
+.bg-tiktok-light { background-color: #000000; color: white; }
+.bg-email-light { background-color: #fce4e4; color: #ea4335; }
+
+/* LOGIN FORM */
+.contact-box {
+  border: none;
+  border-radius: 20px;
+  background: white;
+}
+
+.customs-input {
+  border-radius: 12px;
+  border: 1px solid #ced4da;
+  padding: 10px 15px;
+}
+
+.customs-input:focus {
+  border-color: #2b5b84;
+  box-shadow: 0 0 0 0.2rem rgba(43, 91, 132, 0.25);
+}
+
+.btn-outline-dark {
+  border-radius: 30px;
+  padding: 8px 20px;
+}
+
+
+/* FOOTER */
+.footer {
+  background-color: #C4E2F5;
+  color: #2b5b84;
+  padding: 40px 20px 20px;
+  margin-top: 0px;
+}
+.footer-contact p {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+.footer-bottom {
+  border-top: 1px solid #ffffff;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+/* RESPONSIF */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .about-img {
+    height: 140px;
+  }
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+}
+
+.success-page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #fff5f8,
+        #ffe6ef
+    );
+}
+
+/* =======================================
+   CARD UTAMA
+======================================= */
+.success-card{
+    background: #ffffff;
+
+    /* Sudut membulat */
+    border-radius: 25px;
+
+    /* Jarak isi card */
+    padding: 40px;
+
+    /* Lebar maksimal */
+    max-width: 500px;
+    width: 100%;
+
+    /* Teks rata tengah */
+    text-align: center;
+
+    /* Bayangan */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+
+/* =======================================
+   LINGKARAN IKON
+======================================= */
+.success-icon{
+    width: 120px;
+    height: 120px;
+
+    background: #e8fff0;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+}
+
+
+/* =======================================
+   IKON CHECKLIST
+======================================= */
+.success-icon i{
+    font-size: 60px;
+    color: #28a745;
+}
+
+
+/* =======================================
+   JUDUL
+======================================= */
+.success-title{
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+
+    margin-top: 25px;
+}
+
+
+/* =======================================
+   DESKRIPSI
+======================================= */
+.success-text{
+    color: #777;
+
+    margin-top: 10px;
+    margin-bottom: 25px;
+
+    line-height: 1.7;
+}
+
+
+/* =======================================
+   ID PESANAN
+======================================= */
+.order-number{
+    display: inline-block;
+
+    background: #fff0f6;
+    color: #ff4d91;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+}
+
+
+/* =======================================
+   TOMBOL KEMBALI
+======================================= */
+.btn-home{
+    background: #ff6fa5;
+    color: white;
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+
+/* =======================================
+   EFEK HOVER TOMBOL
+======================================= */
+.btn-home:hover{
+    background: #ff4d91;
+    color: white;
+}
